@@ -1,0 +1,21 @@
+# Gradle e Android
+.gradle/
+.kotlin/
+build/
+local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Configurações locais do Android Studio
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/shelf/
+
+# macOS
+.DS_Store
