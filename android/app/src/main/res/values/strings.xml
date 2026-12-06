@@ -1,4 +1,28 @@
 <resources>
     <string name="app_name">Oscar</string>
-    <string name="greeting">Hello Android!</string>
+    <string name="login">Usuário</string>
+    <string name="senha">Senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="entrando">Entrando…</string>
+    <string name="informe_usuario">Digite seu usuário.</string>
+    <string name="informe_senha">Digite sua senha.</string>
+    <string name="login_invalido">Usuário ou senha incorretos.</string>
+    <string name="login_indisponivel">Não deu para conectar ao servidor. Tente de novo.</string>
+    <string name="boas_vindas">Boas-vindas</string>
+    <string name="trofeu_oscar">Troféu do Oscar</string>
+    <string name="token_votacao">Token de votação: %1$d</string>
+    <string name="votar_filme">Votar em filme</string>
+    <string name="votar_diretor">Votar em diretor</string>
+    <string name="confirmar_voto">Confirmar voto</string>
+    <string name="sair">Sair</string>
+    <string name="voltar">Voltar</string>
+    <string name="filme_exemplo">La La Land</string>
+    <string name="genero_exemplo">Musical</string>
+    <string name="diretor_james_cameron">James Cameron</string>
+    <string name="diretor_steven_spielberg">Steven Spielberg</string>
+    <string name="votar">Votar</string>
+    <string name="filme_nao_escolhido">Nenhum filme escolhido.</string>
+    <string name="diretor_nao_escolhido">Nenhum diretor escolhido.</string>
+    <string name="digitar_token">Digite seu token</string>
+    <string name="confirmar">Confirmar</string>
 </resources>
