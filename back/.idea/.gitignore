@@ -6,3 +6,6 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# Configuração local com senha de demonstração
+/runConfigurations/Oscar_Demo.xml

@@ -3,7 +3,6 @@ package com.example.oscar
 import android.Manifest
 import android.app.Activity
 import android.content.Intent
-import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
@@ -17,6 +16,10 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
 
 class MainActivity : Activity() {
+    private companion object {
+        const val PEDIDO_REDE_LOCAL = 1
+    }
+
     private val escopo = MainScope()
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -41,10 +44,9 @@ class MainActivity : Activity() {
                 return@setOnClickListener
             }
             if (Build.VERSION.SDK_INT >= 37 &&
-                (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0 &&
                 checkSelfPermission(Manifest.permission.ACCESS_LOCAL_NETWORK) != PackageManager.PERMISSION_GRANTED
             ) {
-                requestPermissions(arrayOf(Manifest.permission.ACCESS_LOCAL_NETWORK), 1)
+                requestPermissions(arrayOf(Manifest.permission.ACCESS_LOCAL_NETWORK), PEDIDO_REDE_LOCAL)
                 return@setOnClickListener
             }
 
@@ -68,6 +70,19 @@ class MainActivity : Activity() {
                     botaoEntrar.setText(R.string.entrar)
                 }
             }
+        }
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == PEDIDO_REDE_LOCAL &&
+            grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED
+        ) {
+            findViewById<Button>(R.id.botao_entrar).performClick()
         }
     }
 

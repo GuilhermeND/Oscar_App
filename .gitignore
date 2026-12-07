@@ -3,22 +3,24 @@
 .kotlin/
 build/
 local.properties
-/captures/
+captures/
 .externalNativeBuild/
 .cxx/
 
-# Configurações locais do Android Studio
+# Configurações locais das IDEs
 *.iml
-/.idea/caches
-/.idea/libraries
+/.idea/caches/
+/.idea/libraries/
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 /.idea/shelf/
+/android/.idea/
 
 # macOS
 .DS_Store
 
-# Banco local do backend
+# Build Maven e banco local do backend
+/back/target/
 /back/data/
