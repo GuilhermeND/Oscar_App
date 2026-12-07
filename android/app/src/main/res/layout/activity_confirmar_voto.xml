@@ -26,12 +26,14 @@
             android:layout_marginBottom="16dp" />
 
         <TextView
+            android:id="@+id/voto_filme"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/filme_nao_escolhido"
             android:layout_marginBottom="8dp" />
 
         <TextView
+            android:id="@+id/voto_diretor"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/diretor_nao_escolhido"
@@ -43,6 +45,7 @@
             android:layout_height="wrap_content"
             android:hint="@string/digitar_token"
             android:inputType="number"
+            android:maxLength="3"
             android:maxLines="1"
             android:layout_marginBottom="8dp" />
 
@@ -51,5 +54,13 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/confirmar" />
+
+        <ProgressBar
+            android:id="@+id/progresso_confirmacao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
     </LinearLayout>
 </ScrollView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- O app não usa as notificações do Picasso, só o carregamento de imagens -->
+    <issue id="NotificationPermission">
+        <ignore regexp="com\.squareup\.picasso" />
+    </issue>
+</lint>

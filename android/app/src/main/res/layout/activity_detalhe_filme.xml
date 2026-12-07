@@ -18,26 +18,26 @@
             android:layout_marginBottom="12dp" />
 
         <TextView
+            android:id="@+id/nome_filme"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/filme_exemplo"
             android:textAppearance="?android:attr/textAppearanceLarge"
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
 
         <ImageView
+            android:id="@+id/poster_filme"
             android:layout_width="match_parent"
-            android:layout_height="220dp"
+            android:layout_height="360dp"
             android:layout_marginBottom="16dp"
             android:background="@color/fundo_poster"
-            android:scaleType="center"
-            android:src="@android:drawable/ic_media_play"
+            android:scaleType="centerInside"
             android:importantForAccessibility="no" />
 
         <TextView
+            android:id="@+id/genero_filme"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/genero_exemplo"
             android:layout_marginBottom="16dp" />
 
         <Button

@@ -25,30 +25,32 @@
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
 
+        <ProgressBar
+            android:id="@+id/progresso_diretores"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/mensagem_diretores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
         <RadioGroup
             android:id="@+id/diretores"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:orientation="vertical">
-
-            <RadioButton
-                android:id="@+id/diretor_james_cameron"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/diretor_james_cameron" />
-
-            <RadioButton
-                android:id="@+id/diretor_steven_spielberg"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/diretor_steven_spielberg" />
-        </RadioGroup>
+            android:orientation="vertical" />
 
         <Button
             android:id="@+id/botao_votar_diretor"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:enabled="false"
             android:text="@string/votar" />
     </LinearLayout>
 </ScrollView>
